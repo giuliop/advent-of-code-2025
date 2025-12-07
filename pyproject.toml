@@ -1,0 +1,12 @@
+[project]
+name = "2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "advent-of-code-data>=2.1.0",
+    "ipykernel>=7.1.0",
+    "ipython>=9.8.0",
+    "python-dotenv>=1.0.0",
+]
